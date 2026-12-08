@@ -1,0 +1,13 @@
+[project]
+name = "message-types-exercise"
+version = "0.1.0"
+description = "使用 Python 类型标注查找最后一条用户消息"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest==8.3.5"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
