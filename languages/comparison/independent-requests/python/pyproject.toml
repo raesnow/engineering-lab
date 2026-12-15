@@ -1,0 +1,13 @@
+[project]
+name = "independent-requests-experiment"
+version = "0.1.0"
+description = "比较独立异步请求的顺序、并发与失败行为"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest==8.3.5"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
